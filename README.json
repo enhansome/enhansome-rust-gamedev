@@ -19,7 +19,7 @@
             "open_issues": 177,
             "owner": "google",
             "repo": "comprehensive-rust",
-            "stars": 33578,
+            "stars": 33577,
             "topics": [
               "android",
               "classroom",
@@ -49,7 +49,7 @@
             "open_issues": 3,
             "owner": "ralfbiedert",
             "repo": "cheats.rs",
-            "stars": 4584,
+            "stars": 4583,
             "topics": [
               "cheatsheet",
               "language",
@@ -77,10 +77,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T06:52:39Z",
-            "open_issues": 3582,
+            "open_issues": 3595,
             "owner": "bevyengine",
             "repo": "bevy",
-            "stars": 50052,
+            "stars": 50067,
             "topics": [
               "bevy",
               "game-development",
@@ -104,7 +104,7 @@
             "id": 178597005,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T20:01:55Z",
+            "last_commit": "2026-11-28T17:46:01Z",
             "open_issues": 60,
             "owner": "FyroxEngine",
             "repo": "Fyrox",
@@ -290,10 +290,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:50:59Z",
-            "open_issues": 1375,
+            "open_issues": 1393,
             "owner": "gfx-rs",
             "repo": "wgpu",
-            "stars": 18654,
+            "stars": 18658,
             "topics": [
               "d3d12",
               "gpu",
@@ -323,7 +323,7 @@
             "open_issues": 107,
             "owner": "EmbarkStudios",
             "repo": "rust-gpu",
-            "stars": 7548,
+            "stars": 7547,
             "topics": [
               "gpu-programming",
               "rust",
@@ -396,7 +396,7 @@
             "open_issues": 11,
             "owner": "webgpu",
             "repo": "webgpufundamentals",
-            "stars": 1066,
+            "stars": 1067,
             "topics": [
               "graphics",
               "webgpu"
@@ -451,7 +451,7 @@
             "open_issues": 117,
             "owner": "dimforge",
             "repo": "rapier",
-            "stars": 6134,
+            "stars": 6140,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:17.890Z"
@@ -472,7 +472,7 @@
             "open_issues": 225,
             "owner": "avianphysics",
             "repo": "avian",
-            "stars": 3315,
+            "stars": 3314,
             "topics": [
               "2d",
               "3d",
@@ -509,7 +509,7 @@
             "open_issues": 4,
             "owner": "veloren",
             "repo": "veloren",
-            "stars": 7719,
+            "stars": 7721,
             "topics": [
               "3d",
               "cube",
@@ -579,10 +579,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T06:52:39Z",
-                "open_issues": 3582,
+                "open_issues": 3595,
                 "owner": "bevyengine",
                 "repo": "bevy",
-                "stars": 50052,
+                "stars": 50067,
                 "topics": [
                   "bevy",
                   "game-development",
@@ -642,7 +642,7 @@
                 "open_issues": 150,
                 "owner": "dimforge",
                 "repo": "bevy_rapier",
-                "stars": 1583,
+                "stars": 1582,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:59:17.890Z"
@@ -663,7 +663,7 @@
                 "open_issues": 20,
                 "owner": "djeedai",
                 "repo": "bevy_tweening",
-                "stars": 579,
+                "stars": 578,
                 "topics": [
                   "animation",
                   "bevy",
@@ -717,7 +717,7 @@
                 "open_issues": 39,
                 "owner": "Leafwing-Studios",
                 "repo": "leafwing-input-manager",
-                "stars": 977,
+                "stars": 976,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:59:17.890Z"
@@ -738,7 +738,7 @@
                 "open_issues": 8,
                 "owner": "bonsairobo",
                 "repo": "smooth-bevy-cameras",
-                "stars": 316,
+                "stars": 315,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:59:17.890Z"
@@ -759,7 +759,7 @@
                 "open_issues": 88,
                 "owner": "StarArawn",
                 "repo": "bevy_ecs_tilemap",
-                "stars": 1294,
+                "stars": 1293,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:59:17.890Z"
@@ -780,7 +780,7 @@
                 "open_issues": 55,
                 "owner": "djeedai",
                 "repo": "bevy_hanabi",
-                "stars": 1454,
+                "stars": 1453,
                 "topics": [
                   "bevy",
                   "bevy-plugin",
@@ -836,10 +836,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T06:52:39Z",
-                "open_issues": 3582,
+                "open_issues": 3595,
                 "owner": "bevyengine",
                 "repo": "bevy",
-                "stars": 50052,
+                "stars": 50067,
                 "topics": [
                   "bevy",
                   "game-development",
@@ -874,11 +874,11 @@
             "id": 21938243,
             "language": "Rust",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-27T21:47:19Z",
+            "last_commit": "2026-11-28T20:46:18Z",
             "open_issues": 8,
             "owner": "rust-unofficial",
             "repo": "awesome-rust",
-            "stars": 60876,
+            "stars": 60889,
             "topics": [
               "awesome",
               "rust"
@@ -926,11 +926,11 @@
             "id": 21958186,
             "language": "Markdown",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:08:35Z",
+            "last_commit": "2026-11-28T02:45:02Z",
             "open_issues": 1,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17886,
+            "stars": 17893,
             "topics": [
               "art",
               "awesome",
@@ -1010,7 +1010,7 @@
             "open_issues": 9,
             "owner": "dawdle-deer",
             "repo": "awesome-learn-gamedev",
-            "stars": 3623,
+            "stars": 3624,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1037,7 +1037,7 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-08-25T18:12:52Z",
-            "open_issues": 51,
+            "open_issues": 50,
             "owner": "Calinou",
             "repo": "awesome-gamedev",
             "stars": 3239,
@@ -1067,7 +1067,7 @@
             "open_issues": 3,
             "owner": "Yonaba",
             "repo": "awesome-one-person-games",
-            "stars": 425,
+            "stars": 424,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1086,7 +1086,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:34:01.739Z",
+    "last_updated": "2026-11-28T22:49:20.228Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection about rust gamedev resources.",
